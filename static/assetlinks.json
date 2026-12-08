@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.pythonanywhere.moin0188.twa",
+        "sha256_cert_fingerprints": ["28:54:57:E6:AC:63:F2:7E:D7:A5:81:23:EC:BA:7A:09:BB:B9:D1:A0:4D:21:CB:BC:91:B8:34:40:D5:71:36:CF"]
+      }
+    }]
