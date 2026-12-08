@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.db
+*.zip
+*.keystore
+signing-key-info.txt
